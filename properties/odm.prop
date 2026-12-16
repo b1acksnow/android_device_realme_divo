@@ -1,0 +1,6 @@
+# Regional properties
+ro.product.property_source_order=odm,vendor,product,system_ext,system
+ro.product.odm.device=RE5C4FL1
+ro.product.odm.model=RMX3800
+ro.product.odm.name=RMX3800
+ro.vendor.oplus.regionmark=CN
